@@ -73,6 +73,7 @@ All tools on this list are:
 | [Unit Converter](https://wowhow.cloud/tools/unit-converter) | Convert between 200+ units across length, weight, temperature, area, volume, and more. | wowhow.cloud |
 | [CAGR Calculator](https://wowhow.cloud/tools/cagr-calculator) | Compound Annual Growth Rate calculator for investments and business metrics. | wowhow.cloud |
 | [GSTIN Validator](https://wowhow.cloud/tools/gstin-validator) | Validate any Indian GSTIN with checksum verification and state code lookup. | wowhow.cloud |
+| [Label Registration Drift](https://kit.chcbz.net/tools/label-pitch-drift/) | Estimate a test pitch for linear label drift from first and last printed offsets, with calculations performed in the browser. | Kit (chcbz) |
 
 ---
 
