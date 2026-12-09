@@ -59,6 +59,7 @@ All tools on this list are:
 | Tool | Description | Source |
 |------|-------------|--------|
 | [Word Counter](https://wowhow.cloud/tools/word-counter) | Word count, character count, reading time, keyword density analysis. | wowhow.cloud |
+| [Text Tool Shed](https://texttoolshed.com/) | Count words, check readability, and compare drafts locally in the browser. | Basklee |
 | [Meta Tag Generator](https://wowhow.cloud/tools/meta-tag-generator) | Generate SEO meta tags, Open Graph, and Twitter Card HTML. Live preview. | wowhow.cloud |
 | [Slug Generator](https://wowhow.cloud/tools/slug-generator) | Convert any text to URL-friendly slugs with custom separator and casing options. | wowhow.cloud |
 | [Readability Score](https://wowhow.cloud/tools/readability-score) | Flesch-Kincaid, Gunning Fog, SMOG, and Coleman-Liau readability scores. | wowhow.cloud |
