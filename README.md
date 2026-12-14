@@ -53,6 +53,7 @@ All tools on this list are:
 | [Payment Fee Calculator](https://wowhow.cloud/tools/payment-fee-calculator) | Calculate Stripe, Razorpay, PayPal processing fees and how much to charge to net a target amount. | wowhow.cloud |
 | [Cron Expression Generator](https://wowhow.cloud/tools/cron-expression-generator) | Build and validate cron expressions with human-readable descriptions. | wowhow.cloud |
 | [BMI Calculator](https://wowhow.cloud/tools/bmi-calculator) | WHO-standard BMI calculator with 6 categories. Height in cm or ft/in, weight in kg or lbs. | wowhow.cloud |
+| [Qilivo CSV Data Profiler](https://qilivo.com/en/spreadsheets/profile/) | Summarizes column types, missing values, repeated values and numeric outliers in a CSV file. | Qilivo |
 
 ## SEO & Content Tools
 
