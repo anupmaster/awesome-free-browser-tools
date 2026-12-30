@@ -73,6 +73,7 @@ All tools on this list are:
 | [Unit Converter](https://wowhow.cloud/tools/unit-converter) | Convert between 200+ units across length, weight, temperature, area, volume, and more. | wowhow.cloud |
 | [CAGR Calculator](https://wowhow.cloud/tools/cagr-calculator) | Compound Annual Growth Rate calculator for investments and business metrics. | wowhow.cloud |
 | [GSTIN Validator](https://wowhow.cloud/tools/gstin-validator) | Validate any Indian GSTIN with checksum verification and state code lookup. | wowhow.cloud |
+| [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Combine two photos into a free browser-local branded PNG board; separate AI video generation is paid. | LobbyClip / jimmysenior |
 
 ---
 
